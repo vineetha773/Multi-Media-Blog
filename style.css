@@ -1,0 +1,118 @@
+/* General Page Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #f5f6fa; /* Crisp off-white text */
+    background-color: #050505; /* Deep matte black */
+    margin: 0;
+    padding: 30px;
+}
+
+/* Heading Styles */
+h1 {
+    /* Electric Indigo to Blue Gradient */
+    background: linear-gradient(135deg, #6a11cb 0%, #b00793 100%);
+    color: #ffffff;            
+    padding: 40px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(106, 17, 203, 0.4); /* Indigo glow */
+    border-bottom: 6px solid #f1c40f; /* Gold accent bottom */
+}
+
+h2 {
+    /* Sunset Fire Gradient (Orange to Deep Pink) */
+    background: linear-gradient(90deg,Blue 0%,  Orange 100%);
+    -webkit-background-clip: padding-box; /* Ensures background stays in box */
+    color: #ffffff; 
+    padding: 20px;
+    border-radius: 12px;
+    /* Electric Cyan Left Accent */
+    border-left: 12px solid #00d2ff; 
+    margin-top: 60px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    box-shadow: 0 4px 15px rgba(237, 66, 100, 0.3);
+}
+
+h3 {
+    color: #00d2ff; /* Ice Blue */
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+    margin-top: 40px;
+}
+
+/* Text Container Styling */
+p {
+    background-color: rgba(255, 255, 255, 0.05); /* Tinted glass effect */
+    padding: 25px 30px;
+    border-radius: 0 15px 15px 0; /* Rounded on the right side */
+    margin-bottom: 50px;
+    /* Stylish Left Border */
+    border-left: 6px solid #f1c40f; /* Vibrant Gold left border */
+    color: #dcdde1;
+    line-height: 1.8;
+}
+
+/* --- Media Elements --- */
+
+/* Audio Player with Cyan Neon Glow */
+audio {
+    display: block;
+    margin: 25px 0 45px 0;
+    width: 100%;
+    border-radius: 50px;
+    box-shadow: 0 15px 30px rgba(0, 210, 255, 0.4); 
+
+}
+
+
+/* Image Styling */
+img {
+    border: 3px solid #ffffff;
+    border-radius: 15px;
+    /* Vertical gap below the image */
+    margin-bottom: 40px; 
+    /* Horizontal gap to the right of the image */
+    margin-right: 25px; 
+    box-shadow: 0 10px 30px rgba(232, 228, 3, 0.3); 
+    transition: transform 0.4s ease;
+    /* Allows elements to sit side-by-side while respecting margins */
+    display: inline-block; 
+    vertical-align: middle;
+}
+
+/* Video Styling */
+video {
+    max-width: 100%;
+    background-color: #000;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    box-shadow: 0 -15px 45px rgba(237, 66, 100, 0.2);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    /* Allows elements to sit side-by-side */
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* Interactive Hover Lift */
+img:hover, video:hover {
+    transform: scale(1.05);
+    box-shadow: 0 30px 60px rgba(0, 210, 255, 0.5);
+}
+
+/* Utility Formatting */
+mark {
+    background-color: #00d2ff; /* Cyan highlight */
+    color: #000;
+    padding: 3px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+u {
+    text-decoration: none;
+    border-bottom: 3px solid #ff8c00; /* Sunset Orange underline */
+}
